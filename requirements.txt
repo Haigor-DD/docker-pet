@@ -1,0 +1,4 @@
+minio
+pandas
+fsspec
+s3fs
